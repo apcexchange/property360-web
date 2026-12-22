@@ -20,11 +20,12 @@ export function LegalLayout({
             </span>
             <span className="text-lg text-foundation-700">Property360</span>
           </Link>
-          <nav className="flex items-center gap-5 text-sm text-ink-muted">
-            <Link href="/support" className="hover:text-foundation-700">Support</Link>
+          <nav className="flex flex-wrap items-center gap-4 text-sm text-ink-muted">
+            <Link href="/guides" className="hover:text-foundation-700">Blog</Link>
+            <Link href="/about" className="hover:text-foundation-700">About</Link>
+            <Link href="/contact" className="hover:text-foundation-700">Contact</Link>
             <Link href="/privacy" className="hover:text-foundation-700">Privacy</Link>
             <Link href="/terms" className="hover:text-foundation-700">Terms</Link>
-            <Link href="/delete-account" className="hover:text-foundation-700">Delete account</Link>
           </nav>
         </div>
       </header>

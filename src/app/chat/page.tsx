@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: "Chat with Property360",
   description:
     "Ask the Property360 assistant anything about collecting rent, managing tenants and running your properties. Real answers in seconds, a real person if you need one.",
+  robots: { index: false, follow: true },
   alternates: { canonical: "/chat" },
   openGraph: {
     title: "Chat with Property360",

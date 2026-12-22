@@ -305,7 +305,57 @@ export default async function GuidePage({
             .
           </p>
 
-          <div className="mt-12 rounded-2xl border border-foundation-700/10 bg-white p-6">
+          <section
+            aria-label="About the author"
+            className="mt-10 rounded-2xl border border-foundation-700/10 bg-paper-deep/50 p-6"
+          >
+            <p className="eyebrow">Published by</p>
+            <h2 className="mt-1 font-display text-[18px] font-bold text-foundation-700">
+              {meta.author}
+            </h2>
+            <p className="mt-2 text-[14px] leading-relaxed text-ink-muted">
+              Written and maintained in Lagos by the Property360 team. We
+              publish practical guides, checklists, and free calculators to help
+              Nigerian tenants, landlords, and property managers make clearer
+              decisions. Read our{" "}
+              <Link
+                href="/editorial-policy"
+                className="font-semibold text-foundation-700 underline decoration-cryola-400 underline-offset-4"
+              >
+                editorial standards
+              </Link>{" "}
+              or learn more{" "}
+              <Link
+                href="/about"
+                className="font-semibold text-foundation-700 underline decoration-cryola-400 underline-offset-4"
+              >
+                about Property360
+              </Link>
+              .
+            </p>
+            <div className="mt-4 flex flex-wrap gap-3 text-[13px] font-semibold">
+              <Link
+                href="/guides/tools/move-in-cost-calculator"
+                className="text-foundation-700 underline decoration-cryola-400 underline-offset-4"
+              >
+                Move-in Cost Calculator
+              </Link>
+              <Link
+                href="/guides/tools/rent-affordability-calculator"
+                className="text-foundation-700 underline decoration-cryola-400 underline-offset-4"
+              >
+                Annual Rent Savings Planner
+              </Link>
+              <Link
+                href="/guides/tools/quit-notice-calculator"
+                className="text-foundation-700 underline decoration-cryola-400 underline-offset-4"
+              >
+                Notice Period Calculator
+              </Link>
+            </div>
+          </section>
+
+          <div className="mt-10 rounded-2xl border border-foundation-700/10 bg-white p-6">
             <h2 className="text-[20px] font-bold text-foundation-700">
               Keep your property records together
             </h2>

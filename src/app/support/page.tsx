@@ -1,6 +1,8 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { Mail, MessageCircle, LifeBuoy, Clock } from "lucide-react";
+import { Nav } from "@/components/landing/Nav";
+import { Footer } from "@/components/landing/Footer";
 
 export const metadata: Metadata = {
   title: "Support, Property360",
@@ -18,22 +20,8 @@ export const metadata: Metadata = {
 
 export default function SupportPage() {
   return (
-    <div className="min-h-screen bg-canvas text-foundation-700">
-      <header className="border-b border-border bg-canvas/80 backdrop-blur-md">
-        <div className="mx-auto flex max-w-3xl items-center justify-between px-6 py-4">
-          <Link href="/" className="flex items-center gap-2 font-semibold tracking-tight">
-            <span className="grid h-8 w-8 place-items-center rounded-lg bg-foundation-700 text-cryola-300">
-              P
-            </span>
-            <span className="text-lg text-foundation-700">Property360</span>
-          </Link>
-          <nav className="flex items-center gap-5 text-sm text-ink-muted">
-            <Link href="/privacy" className="hover:text-foundation-700">Privacy</Link>
-            <Link href="/terms" className="hover:text-foundation-700">Terms</Link>
-            <Link href="/delete-account" className="hover:text-foundation-700">Delete account</Link>
-          </nav>
-        </div>
-      </header>
+    <div className="min-h-screen bg-paper text-foundation-700">
+      <Nav />
 
       <main className="mx-auto max-w-3xl px-6 py-16">
         <div className="border-b border-border pb-6">
@@ -65,7 +53,9 @@ export default function SupportPage() {
           </a>
 
           <a
-            href="https://wa.me/2348000000000"
+            href="https://wa.me/2349027788838"
+            target="_blank"
+            rel="noopener noreferrer"
             className="group flex items-start gap-4 rounded-2xl border border-border bg-surface p-5 shadow-card transition hover:border-foundation-500"
           >
             <span className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-foundation-700 text-cryola-300">
@@ -73,7 +63,7 @@ export default function SupportPage() {
             </span>
             <div>
               <h2 className="text-base font-semibold text-foundation-700">WhatsApp</h2>
-              <p className="mt-1 text-sm text-ink-muted">+234 800 000 0000</p>
+              <p className="mt-1 text-sm text-ink-muted">+234 902 778 8838</p>
               <p className="mt-1 text-xs text-ink-muted">
                 Mon&ndash;Fri, 9am&ndash;6pm WAT.
               </p>
@@ -211,19 +201,7 @@ export default function SupportPage() {
         </p>
       </main>
 
-      <footer className="border-t border-border bg-surface py-8">
-        <div className="mx-auto flex max-w-3xl flex-col items-center justify-between gap-3 px-6 text-sm text-ink-muted md:flex-row">
-          <p>© {new Date().getFullYear()} Property360. Lagos, Nigeria.</p>
-          <div className="flex items-center gap-5">
-            <Link href="/privacy" className="hover:text-foundation-700">Privacy</Link>
-            <Link href="/terms" className="hover:text-foundation-700">Terms</Link>
-            <Link href="/delete-account" className="hover:text-foundation-700">Delete account</Link>
-            <a href="mailto:support@property360.africa" className="hover:text-foundation-700">
-              support@property360.africa
-            </a>
-          </div>
-        </div>
-      </footer>
+      <Footer />
     </div>
   );
 }
