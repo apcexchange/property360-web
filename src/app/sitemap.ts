@@ -12,6 +12,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const staticEntries: MetadataRoute.Sitemap = [
     { url: `${SITE_URL}/`, lastModified, changeFrequency: "weekly", priority: 1 },
+    { url: `${SITE_URL}/peter`, lastModified, changeFrequency: "weekly", priority: 0.92 },
     { url: `${SITE_URL}/listings`, lastModified, changeFrequency: "hourly", priority: 0.95 },
     { url: `${SITE_URL}/landlord`, lastModified, changeFrequency: "monthly", priority: 0.9 },
     { url: `${SITE_URL}/tenant`, lastModified, changeFrequency: "monthly", priority: 0.9 },
@@ -25,6 +26,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${SITE_URL}/editorial-policy`, lastModified, changeFrequency: "yearly", priority: 0.5 },
     { url: `${SITE_URL}/pricing`, lastModified, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/about`, lastModified, changeFrequency: "monthly", priority: 0.65 },
+    { url: `${SITE_URL}/peter`, lastModified, changeFrequency: "weekly", priority: 0.75 },
     { url: `${SITE_URL}/contact`, lastModified, changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE_URL}/support`, lastModified, changeFrequency: "monthly", priority: 0.55 },
     { url: `${SITE_URL}/privacy`, lastModified, changeFrequency: "yearly", priority: 0.4 },
