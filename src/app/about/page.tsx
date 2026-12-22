@@ -64,11 +64,35 @@ export default function AboutPage() {
             a marketplace where every listing is tied to a verified landlord.
           </p>
 
+          <h2>Free guides and rental tools for Nigeria</h2>
+          <p>
+            Beyond our software, we publish a free library of plain-English{" "}
+            <Link href="/guides">Nigerian property guides</Link> and interactive
+            calculators — including our{" "}
+            <Link href="/guides/tools/move-in-cost-calculator">
+              Move-in Cost Calculator
+            </Link>
+            ,{" "}
+            <Link href="/guides/tools/rent-affordability-calculator">
+              Annual Rent Savings Planner
+            </Link>
+            , and{" "}
+            <Link href="/guides/tools/quit-notice-calculator">
+              Tenancy Notice Period Calculator
+            </Link>
+            . Every resource follows our public{" "}
+            <Link href="/editorial-policy">editorial policy</Link> so renters
+            and landlords get clear, practical guidance without sales hype.
+          </p>
+
           <h2>Where we are</h2>
           <p>
-            Headquartered in Lagos, with landlords and tenants using the app across
-            the country. The team writes code, talks to landlords on WhatsApp, and
-            ships releases every couple of weeks.
+            Property360 is headquartered in Lagos at GM Mall, KM 46 Lekki-Epe
+            Expressway, opposite SBI Hotel, Sangotedo, Lagos, serving landlords,
+            tenants, and property managers across Nigeria. Our team builds
+            software, speaks directly with landlords and renters every week, and
+            continuously updates both our platform and our public resource
+            library.
           </p>
         </div>
 

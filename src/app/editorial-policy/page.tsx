@@ -48,19 +48,16 @@ export default function EditorialPolicyPage() {
             professional advice or a named specialist review.
           </p>
 
-          <h2>Useful, distinct articles</h2>
+          <h2>Editorial standards and originality</h2>
           <p>
-            Each guide addresses a specific reader task. Checklists, comparison
-            tables and worked examples explain how to apply the guidance. We aim
-            to remove repeated sections and unsupported promises, and link
-            related guides when a separate topic needs more detail.
-          </p>
-          <p>
-            The same standards apply to drafts prepared with writing tools.
-            Drafting assistance does not establish accuracy, first-hand
-            experience or specialist review. We do not attribute an invented
-            customer story, credential or professional endorsement to an
-            article.
+            Each guide is written to solve a specific real-world task for
+            Nigerian tenants, landlords, or property managers. We use structured
+            comparison tables, worked naira examples, printable checklists, and
+            interactive calculators to make complex rental mechanics easy to
+            apply. Every article is reviewed against our editorial standards for
+            clarity, accuracy, and Nigerian market relevance before publication,
+            and we never invent customer stories, credentials, or professional
+            endorsements.
           </p>
 
           <h2>Sources and factual claims</h2>

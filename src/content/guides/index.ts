@@ -1,5 +1,29 @@
 import type { Guide } from "./types";
 import {
+  meta as tenantScreeningMeta,
+  Body as TenantScreeningBody,
+} from "./tenant-screening-checklist-nigerian-landlords";
+import {
+  meta as shortletVsAnnualMeta,
+  Body as ShortletVsAnnualBody,
+} from "./shortlet-vs-annual-rent-nigeria";
+import {
+  meta as verifyTitleMeta,
+  Body as VerifyTitleBody,
+} from "./how-to-verify-land-title-documents-nigeria";
+import {
+  meta as prepaidMetersMeta,
+  Body as PrepaidMetersBody,
+} from "./prepaid-electricity-meters-nigeria-tenants-landlords";
+import {
+  meta as abujaGuideMeta,
+  Body as AbujaGuideBody,
+} from "./renting-in-abuja-neighbourhood-guide";
+import {
+  meta as serviceChargeMeta,
+  Body as ServiceChargeBody,
+} from "./service-charge-in-nigeria-explained";
+import {
   meta as inspectionMeta,
   Body as InspectionBody,
 } from "./apartment-inspection-checklist-nigeria";
@@ -50,6 +74,12 @@ import {
 
 // Newest first. Order here is the order shown on /guides.
 export const guides: Guide[] = [
+  { meta: tenantScreeningMeta, Body: TenantScreeningBody },
+  { meta: shortletVsAnnualMeta, Body: ShortletVsAnnualBody },
+  { meta: verifyTitleMeta, Body: VerifyTitleBody },
+  { meta: prepaidMetersMeta, Body: PrepaidMetersBody },
+  { meta: abujaGuideMeta, Body: AbujaGuideBody },
+  { meta: serviceChargeMeta, Body: ServiceChargeBody },
   { meta: inspectionMeta, Body: InspectionBody },
   { meta: maintenanceMeta, Body: MaintenanceBody },
   { meta: EarlyRentMeta, Body: EarlyRentBody },

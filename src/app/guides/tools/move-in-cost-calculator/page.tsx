@@ -4,6 +4,7 @@ import { Nav } from "@/components/landing/Nav";
 import { Footer } from "@/components/landing/Footer";
 import { PageHero } from "@/components/marketing/PageHero";
 import { MoveInCostCalculator } from "@/components/marketing/MoveInCostCalculator";
+import { AdSenseScript } from "@/components/marketing/AdSenseScript";
 
 export const metadata: Metadata = {
   title: "Rental Move-in Cost Calculator for Nigeria",
@@ -76,6 +77,7 @@ export default function MoveInCostCalculatorPage() {
         </div>
       </main>
       <Footer />
+      <AdSenseScript />
     </div>
   );
 }
