@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   title: "Watch a demo of Property360",
   description:
     "See Property360 in action. Short walkthroughs for landlords, agencies, and tenants: collect rent online, manage leases, and pay rent with automatic receipts.",
+  robots: { index: false, follow: true },
   alternates: { canonical: "/demo" },
   openGraph: {
     title: "Watch a demo of Property360",

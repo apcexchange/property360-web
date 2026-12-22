@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
+import { Menu, X } from "lucide-react";
 import { session } from "@/lib/session";
 
 const links = [
@@ -25,6 +26,7 @@ function inAppHomeFor(role?: string): string {
 
 export function Nav() {
   const [scrolled, setScrolled] = useState(false);
+  const [mobileOpen, setMobileOpen] = useState(false);
   // Hydration: session is localStorage-backed. Until mounted, render
   // the logged-out variant so anonymous users on first paint never see
   // a misleading "Open dashboard" link.
@@ -53,8 +55,8 @@ export function Nav() {
     >
       <div
         className={`flex items-center justify-between gap-4 rounded-full px-3 py-2 transition-all duration-300 ${
-          scrolled
-            ? "border border-foundation-700/10 bg-paper/80 shadow-[0_18px_36px_-22px_rgb(15_39_44_/_0.18)] backdrop-blur-xl"
+          scrolled || mobileOpen
+            ? "border border-foundation-700/10 bg-paper/95 shadow-[0_18px_36px_-22px_rgb(15_39_44_/_0.18)] backdrop-blur-xl"
             : "border border-transparent bg-transparent"
         }`}
       >
@@ -80,7 +82,7 @@ export function Nav() {
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-1 text-sm md:flex">
+        <nav aria-label="Primary" className="hidden items-center gap-1 text-sm md:flex">
           {links.map((l) => (
             <Link
               key={l.href}
@@ -118,8 +120,68 @@ export function Nav() {
               </Link>
             </>
           )}
+          <button
+            type="button"
+            onClick={() => setMobileOpen((prev) => !prev)}
+            aria-expanded={mobileOpen}
+            aria-controls="mobile-nav-menu"
+            aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"}
+            className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-foundation-700/15 bg-paper text-foundation-700 transition hover:bg-foundation-700/5 md:hidden"
+          >
+            {mobileOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
+          </button>
         </div>
       </div>
+
+      {mobileOpen && (
+        <nav
+          id="mobile-nav-menu"
+          aria-label="Mobile navigation"
+          className="mt-2 rounded-2xl border border-foundation-700/10 bg-paper/98 p-4 shadow-lg backdrop-blur-xl md:hidden"
+        >
+          <div className="grid grid-cols-2 gap-1.5">
+            {links.map((l) => (
+              <Link
+                key={l.href}
+                href={l.href}
+                onClick={() => setMobileOpen(false)}
+                className={`rounded-xl px-3 py-2.5 text-[14px] transition hover:bg-foundation-700/5 ${
+                  l.primary
+                    ? "font-bold text-foundation-700"
+                    : "font-medium text-ink-muted hover:text-foundation-700"
+                }`}
+              >
+                {l.label}
+              </Link>
+            ))}
+            <Link
+              href="/about"
+              onClick={() => setMobileOpen(false)}
+              className="rounded-xl px-3 py-2.5 text-[14px] font-medium text-ink-muted transition hover:bg-foundation-700/5 hover:text-foundation-700"
+            >
+              About
+            </Link>
+            <Link
+              href="/contact"
+              onClick={() => setMobileOpen(false)}
+              className="rounded-xl px-3 py-2.5 text-[14px] font-medium text-ink-muted transition hover:bg-foundation-700/5 hover:text-foundation-700"
+            >
+              Contact
+            </Link>
+          </div>
+          {!(mounted && signedInHref) && (
+            <div className="mt-3 border-t border-foundation-700/10 pt-3">
+              <Link
+                href="/login"
+                onClick={() => setMobileOpen(false)}
+                className="block rounded-xl px-3 py-2 text-center text-[13.5px] font-semibold text-foundation-700 hover:bg-foundation-700/5"
+              >
+                Sign in to existing account
+              </Link>
+            </div>
+          )}
+        </nav>
+      )}
     </motion.header>
   );
 }

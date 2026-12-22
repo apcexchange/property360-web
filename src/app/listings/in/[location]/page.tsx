@@ -173,6 +173,57 @@ export default async function LocationListingsPage({
         )}
       </section>
 
+      {/* Helpful rental resources for visitors in this location */}
+      <section className="border-t border-foundation-700/10 bg-surface py-14">
+        <div className="mx-auto max-w-6xl px-6">
+          <p className="eyebrow">Renting in {loc.label}</p>
+          <h2 className="mt-2 font-display text-[clamp(1.4rem,3vw,2rem)] font-bold text-foundation-700">
+            Before you inspect or pay for a home in {loc.label}
+          </h2>
+          <p className="mt-2 max-w-2xl text-[14.5px] leading-relaxed text-ink-muted">
+            Always inspect the exact unit in person, verify the landlord or
+            authorised agent independently, and request a written breakdown of
+            rent, service charge, caution fee, and utility arrangements before
+            making any transfer.
+          </p>
+          <div className="mt-6 grid gap-4 sm:grid-cols-3">
+            <Link
+              href="/guides/apartment-inspection-checklist-nigeria"
+              className="rounded-xl border border-foundation-700/10 bg-paper p-5 transition hover:border-cryola-400"
+            >
+              <p className="text-[14px] font-bold text-foundation-700">
+                Apartment inspection checklist
+              </p>
+              <p className="mt-1 text-[13px] text-ink-muted">
+                What to test for water, power, drainage, and structural issues during a viewing.
+              </p>
+            </Link>
+            <Link
+              href="/guides/how-to-avoid-rental-scams-nigeria"
+              className="rounded-xl border border-foundation-700/10 bg-paper p-5 transition hover:border-cryola-400"
+            >
+              <p className="text-[14px] font-bold text-foundation-700">
+                How to avoid rental scams
+              </p>
+              <p className="mt-1 text-[13px] text-ink-muted">
+                Practical verification steps before sending rent or an inspection fee.
+              </p>
+            </Link>
+            <Link
+              href="/guides/tools/move-in-cost-calculator"
+              className="rounded-xl border border-foundation-700/10 bg-paper p-5 transition hover:border-cryola-400"
+            >
+              <p className="text-[14px] font-bold text-foundation-700">
+                Move-in cost calculator
+              </p>
+              <p className="mt-1 text-[13px] text-ink-muted">
+                Total your quoted rent, agency, agreement, and caution fees before committing.
+              </p>
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* Internal linking: help crawlers and renters reach other markets. */}
       <section className="border-t border-foundation-700/10 bg-paper-deep/40 py-14">
         <div className="mx-auto max-w-6xl px-6">

@@ -7,6 +7,7 @@ import { Features } from "@/components/landing/Features";
 import { Founding50 } from "@/components/marketing/Founding50";
 import { FoundingBar } from "@/components/marketing/FoundingBar";
 import { FeaturedProperties } from "@/components/marketing/FeaturedProperties";
+import { FeaturedGuides } from "@/components/marketing/FeaturedGuides";
 import { Faq } from "@/components/landing/Faq";
 import { FinalCta } from "@/components/landing/FinalCta";
 import { Footer } from "@/components/landing/Footer";
@@ -36,6 +37,7 @@ export default function Home() {
       <RoleSplit />
       <HowItWorks />
       <Features />
+      <FeaturedGuides />
       <Founding50 />
       <Faq />
       <NewsletterBlock source="newsletter-landing" />

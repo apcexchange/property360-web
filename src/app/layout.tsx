@@ -62,6 +62,9 @@ export const metadata: Metadata = {
     icon: "/icon.png",
     apple: "/apple-icon.png",
   },
+  other: {
+    "google-adsense-account": "ca-pub-6961943244890229",
+  },
   robots: {
     index: true,
     follow: true,
