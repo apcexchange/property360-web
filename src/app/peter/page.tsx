@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowUpRight,
@@ -54,12 +55,21 @@ export const metadata: Metadata = {
     url: PAGE_URL,
     siteName: "Property360",
     type: "profile",
+    images: [
+      {
+        url: `${SITE_URL}/images/peter/realtor-peter-abuja-portrait.jpg`,
+        width: 1024,
+        height: 1280,
+        alt: "Realtor Peter — Trusted Real Estate Consultant in Abuja, Property360",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Realtor Peter — Trusted Real Estate Consultant in Abuja | Property360",
     description:
       "FCDA C of O plots in Guzape 2 & Apo, plus verified estates across Abuja for local and diaspora buyers. 24/7 WhatsApp & phone advisory.",
+    images: [`${SITE_URL}/images/peter/realtor-peter-abuja-portrait.jpg`],
   },
 };
 
@@ -198,6 +208,7 @@ const agentJsonLd = {
       name: "Realtor Peter — Property360",
       alternateName: "Property360 Global Limited",
       url: PAGE_URL,
+      image: `${SITE_URL}/images/peter/realtor-peter-abuja-portrait.jpg`,
       telephone: PHONE_E164,
       priceRange: "₦₦₦",
       description:
@@ -301,53 +312,65 @@ export default function RealtorPeterPage() {
               </div>
             </div>
 
-            <aside className="rounded-2xl border border-rule bg-surface p-7 shadow-[var(--shadow-card)]">
-              <div className="flex items-center justify-between border-b border-rule pb-4">
-                <div>
-                  <p className="font-display text-[20px] font-bold text-foundation-800">
-                    Realtor Peter — Property360
-                  </p>
-                  <p className="mt-0.5 text-[13px] text-ink-muted">
-                    Abuja Real Estate Consultant &amp; Agency
-                  </p>
-                </div>
-                <span className="inline-flex items-center gap-1.5 rounded-full bg-paper-deep px-3 py-1 text-[12px] font-semibold text-foundation-700">
-                  <span className="live-dot h-2 w-2 rounded-full bg-success" />
-                  Open 24/7
-                </span>
+            <aside className="overflow-hidden rounded-2xl border border-rule bg-surface shadow-[var(--shadow-card)]">
+              <div className="relative aspect-[4/4.2] w-full bg-paper-deep">
+                <Image
+                  src="/images/peter/realtor-peter-abuja-portrait.jpg"
+                  alt="Realtor Peter — Real Estate Consultant in Abuja, Property360 Global Limited"
+                  fill
+                  priority
+                  sizes="(max-width: 1024px) 100vw, 420px"
+                  className="object-cover object-top"
+                />
               </div>
+              <div className="p-6">
+                <div className="flex items-center justify-between gap-2 border-b border-rule pb-4">
+                  <div>
+                    <p className="font-display text-[20px] font-bold text-foundation-800">
+                      Realtor Peter — Property360
+                    </p>
+                    <p className="mt-0.5 text-[13px] text-ink-muted">
+                      Abuja Real Estate Consultant &amp; Agency
+                    </p>
+                  </div>
+                  <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-paper-deep px-3 py-1 text-[12px] font-semibold text-foundation-700">
+                    <span className="live-dot h-2 w-2 rounded-full bg-success" />
+                    Open 24/7
+                  </span>
+                </div>
 
-              <dl className="mt-5 space-y-3.5 text-[13.5px]">
-                <div className="flex items-start gap-3">
-                  <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-foundation-700" />
-                  <div>
-                    <dt className="font-semibold text-foundation-800">Verified Titles First</dt>
-                    <dd className="text-ink-muted">
-                      FCDA Approved C of O &amp; vetted Abuja estate allocations
-                    </dd>
+                <dl className="mt-4 space-y-3 text-[13.5px]">
+                  <div className="flex items-start gap-3">
+                    <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-foundation-700" />
+                    <div>
+                      <dt className="font-semibold text-foundation-800">Verified Titles First</dt>
+                      <dd className="text-ink-muted">
+                        FCDA Approved C of O &amp; vetted Abuja estate allocations
+                      </dd>
+                    </div>
                   </div>
-                </div>
-                <div className="flex items-start gap-3">
-                  <Video className="mt-0.5 h-4 w-4 shrink-0 text-foundation-700" />
-                  <div>
-                    <dt className="font-semibold text-foundation-800">
-                      Physical &amp; Live Virtual Tours
-                    </dt>
-                    <dd className="text-ink-muted">
-                      On-site Abuja inspections &amp; live WhatsApp/Zoom diaspora tours
-                    </dd>
+                  <div className="flex items-start gap-3">
+                    <Video className="mt-0.5 h-4 w-4 shrink-0 text-foundation-700" />
+                    <div>
+                      <dt className="font-semibold text-foundation-800">
+                        Physical &amp; Live Virtual Tours
+                      </dt>
+                      <dd className="text-ink-muted">
+                        On-site Abuja inspections &amp; live WhatsApp/Zoom diaspora tours
+                      </dd>
+                    </div>
                   </div>
-                </div>
-                <div className="flex items-start gap-3">
-                  <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-foundation-700" />
-                  <div>
-                    <dt className="font-semibold text-foundation-800">Gwarinpa, Abuja Office</dt>
-                    <dd className="text-ink-muted">
-                      2nd Avenue, By Gilmore Junction, Behind H-Medix, Gwarinpa
-                    </dd>
+                  <div className="flex items-start gap-3">
+                    <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-foundation-700" />
+                    <div>
+                      <dt className="font-semibold text-foundation-800">Gwarinpa, Abuja Office</dt>
+                      <dd className="text-ink-muted">
+                        2nd Avenue, By Gilmore Junction, Behind H-Medix, Gwarinpa
+                      </dd>
+                    </div>
                   </div>
-                </div>
-              </dl>
+                </dl>
+              </div>
             </aside>
           </div>
         </section>
@@ -513,15 +536,26 @@ export default function RealtorPeterPage() {
                 </div>
               </div>
 
-              <div className="flex flex-wrap gap-2.5">
-                {ABUJA_DISTRICTS.map((district) => (
-                  <span
-                    key={district}
-                    className="rounded-full border border-paper/20 bg-foundation-600/80 px-4 py-2 text-[13px] font-medium text-paper"
-                  >
-                    {district}
-                  </span>
-                ))}
+              <div className="space-y-6">
+                <div className="relative aspect-[16/11] w-full overflow-hidden rounded-2xl border border-paper/15 bg-foundation-800">
+                  <Image
+                    src="/images/peter/realtor-peter-executive-advisory.jpg"
+                    alt="Realtor Peter — Executive Real Estate Advisory for Abuja and Diaspora Investors"
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 560px"
+                    className="object-cover object-top"
+                  />
+                </div>
+                <div className="flex flex-wrap gap-2.5">
+                  {ABUJA_DISTRICTS.map((district) => (
+                    <span
+                      key={district}
+                      className="rounded-full border border-paper/20 bg-foundation-600/80 px-4 py-2 text-[13px] font-medium text-paper"
+                    >
+                      {district}
+                    </span>
+                  ))}
+                </div>
               </div>
             </div>
           </div>
